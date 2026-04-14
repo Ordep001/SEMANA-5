@@ -10,18 +10,22 @@ No trabalho dessa semana vamos evoluir o projeto para que a home-page funcione b
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Pedro Henrique da Costa Cunha
+- Matricula: 910998
+- Proposta de projeto escolhida: Site informativo.
+- Breve descrição sobre seu projeto: Site que traz informações a respeito de grandes autores, suas importantes obras e contribuições para a sociedade, como Machado de Assis. 
 
 ## Print da versão responsiva com CSS puro [DESKTOP]
 
 <<  COLOQUE A IMAGEM AQUI >>
+<img width="1366" height="768" alt="Captura de Tela (8)" src="https://github.com/user-attachments/assets/1d69dad6-2906-41d0-a0f5-96c0bc45e6c7" />
+
 
 ## Print da versão responsiva com CSS puro [MOBILE] (*)
 
 <<  COLOQUE A IMAGEM AQUI >>
+![Screenshot_20260413_214942_Chrome](https://github.com/user-attachments/assets/1863813e-44cc-4c93-b219-4303388b500a)
+
 
 
 (*) Utilize as ferramentas do desenvolvedor do seu navegador para colocar no modo reponsivo, escolha um celular qualquer e recarregue a página antes de tirar o print. 
