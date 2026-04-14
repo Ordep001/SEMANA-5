@@ -10,14 +10,15 @@ No trabalho dessa semana vamos evoluir o projeto para que a home-page funcione b
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Pedro Henrique da Costa Cunha
+- Matricula: 910998
+- Proposta de projeto escolhida: Site informativo de autores e suas obras.
+- Breve descrição sobre seu projeto: Site que possibilita espalhar grandes autores e suas volumosas obras para o público em geral que desejar conhece-las, devido a forte capacidade de mudança de vidas e incrementar conhecimentos a população.
 
 ## Print da versão responsiva com CSS puro [DESKTOP]
 
 <<  COLOQUE A IMAGEM AQUI >>
+
 
 ## Print da versão responsiva com CSS puro [MOBILE] (*)
 
